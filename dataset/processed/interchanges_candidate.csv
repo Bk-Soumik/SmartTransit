@@ -1,0 +1,197 @@
+stop_id_1,stop_name_1,transport_mode_1,stop_lat_1,stop_lon_1,stop_id_2,stop_name_2,transport_mode_2,stop_lat_2,stop_lon_2,distance_meters,verification_status,transfer_type
+cFnUoeZrw,Park Street,Bus,22.554189,88.349985,metro_park_street,Park Street,Metro,22.55516,88.35012,108.85663593614117,unverified,candidate
+cUJvNbeqY,Rabindra Sadan,Bus,22.541701,88.346693,metro_rabindra_sadan,Rabindra Sadan,Metro,22.54149,88.34735,71.43655058203119,unverified,candidate
+ctRYGgxNo,Bengal Chemical,Bus,22.580948,88.401122,metro_bengal_chemical,Bengal Chemical,Metro,22.58007,88.4013,99.32492412215767,unverified,candidate
+cjRWFgBRi,VIP Bazar,Bus,22.525929,88.395702,metro_vip_bazar,VIP Bazar,Metro,22.52468,88.39623,149.09539420256058,unverified,candidate
+cbrJcCFRf,Park Street,Bus,22.554761,88.34984,metro_park_street,Park Street,Metro,22.55516,88.35012,52.869224582159426,unverified,candidate
+cREwpXuvH,Girish Park,Bus,22.586281,88.362828,metro_girish_park,Girish Park,Metro,22.58714,88.36294,96.20607478644509,unverified,candidate
+coIcMRNUI,VIP Bazar,Bus,22.525248,88.395705,metro_vip_bazar,VIP Bazar,Metro,22.52468,88.39623,83.04703097231031,unverified,candidate
+cIaHragiO,Bengal Chemical,Bus,22.580707,88.401026,metro_bengal_chemical,Bengal Chemical,Metro,22.58007,88.4013,76.21321580812784,unverified,candidate
+ctOdFXpdH,Bally Ghat,Bus,22.651965,88.349202,rail_bally_ghat,Bally Ghat,Suburban Train,22.65243,88.34791,142.3072314468742,unverified,candidate
+ccPLHLvxv,Belur Math,Bus,22.631324,88.352171,rail_belur_math,Belur Math,Suburban Train,22.6313,88.35058,163.31078855547293,unverified,candidate
+cdVlfEsjD,Chandni Chowk,Bus,22.566862,88.354107,metro_chandni_chowk,Chandni Chowk,Metro,22.56701,88.35416,17.33332692441324,unverified,candidate
+cIidaexfT,Park Street,Bus,22.555362,88.349871,metro_park_street,Park Street,Metro,22.55516,88.35012,34.03415665316232,unverified,candidate
+cJkkYJZbB,Esplanade,Bus,22.564727,88.351125,metro_esplanade,Esplanade,Metro,22.56361,88.35121,124.51102221380896,unverified,candidate
+cnzIHhjSO,Behala Chowrasta,Bus,22.485466,88.312668,metro_behala_chowrasta,Behala Chowrasta,Metro,22.48735,88.31338,221.89573193292975,unverified,candidate
+cgLZkpLxH,City Centre,Bus,22.588319,88.409925,metro_city_centre,City Centre,Metro,22.5871,88.40789,249.0425824804408,unverified,candidate
+cxmgRBzPV,New Barrackpore,Bus,22.686893,88.445137,rail_new_barrackpore,New Barrackpore,Suburban Train,22.68676,88.44462,55.062953162996955,unverified,candidate
+cygFxAaDp,Belur Math,Bus,22.631428,88.352078,rail_belur_math,Belur Math,Suburban Train,22.6313,88.35058,154.40146892525917,unverified,candidate
+clWvnczlO,Dakshineswar,Bus,22.653387,88.363351,metro_dakshineswar,Dakshineswar,Metro,22.65403,88.36375,82.3918199935202,unverified,candidate
+crXyjXgNy,Karunamoyee,Bus,22.584979,88.422297,metro_karunamoyee,Karunamoyee,Metro,22.58638,88.42153,174.55528492664115,unverified,candidate
+caVFVOjbe,Karunamoyee,Bus,22.585184,88.422386,metro_karunamoyee,Karunamoyee,Metro,22.58638,88.42153,159.40359616888435,unverified,candidate
+cShIQizrD,Rajchandrapur,Bus,22.654657,88.322815,rail_rajchandrapur,Rajchandrapur,Suburban Train,22.65291,88.32131,248.16701035476567,unverified,candidate
+cuGOqOWph,Esplanade,Bus,22.562707,88.350736,metro_esplanade,Esplanade,Metro,22.56361,88.35121,111.58379821685489,unverified,candidate
+cSAkjeOjN,Majerhat,Bus,22.519159,88.323872,metro_majerhat,Majerhat,Metro,22.51915,88.32366,21.798878603979492,unverified,candidate
+cSAkjeOjN,Majerhat,Bus,22.519159,88.323872,rail_majerhat,Majerhat,Suburban Train,22.51905,88.32213,179.34220438040185,unverified,candidate
+cwHSjHYhT,New Barrackpore,Bus,22.686879,88.445152,rail_new_barrackpore,New Barrackpore,Suburban Train,22.68676,88.44462,56.15976037484681,unverified,candidate
+cIpTkDRXX,Sealdah,Bus,22.565415,88.37017,metro_sealdah,Sealdah,Metro,22.56661,88.36978,138.78117651032602,unverified,candidate
+cpusCbgQD,Patipukur,Bus,22.608229,88.395649,rail_patipukur,Patipukur,Suburban Train,22.60655,88.39525,191.13616004246424,unverified,candidate
+cbYDhmrQq,City Centre,Bus,22.588081,88.409963,metro_city_centre,City Centre,Metro,22.5871,88.40789,239.15204221179815,unverified,candidate
+coEVDLygg,Chandni Chowk,Bus,22.567104,88.354384,metro_chandni_chowk,Chandni Chowk,Metro,22.56701,88.35416,25.264094700248247,unverified,candidate
+ctevobyur,Titagarh,Bus,22.741352,88.372752,rail_titagarh,Titagarh,Suburban Train,22.74113,88.37458,189.08087976219,unverified,candidate
+cjFokTOJH,Princep Ghat,Bus,22.55502,88.33207,rail_princep_ghat,Princep Ghat,Suburban Train,22.55659,88.33141,187.27046551833172,unverified,candidate
+cCOQztrjB,Dignagar,Bus,23.31905,88.453941,rail_dignagar,Dignagar,Suburban Train,23.31888,88.45591,201.9452188891525,unverified,candidate
+cdTcLDruZ,Bally Ghat,Bus,22.651695,88.348208,rail_bally_ghat,Bally Ghat,Suburban Train,22.65243,88.34791,87.26194003033419,unverified,candidate
+cOzHVLxxK,Bally Ghat,Bus,22.65197,88.348152,rail_bally_ghat,Bally Ghat,Suburban Train,22.65243,88.34791,56.85934990095682,unverified,candidate
+cNksWbusN,Park Street,Bus,22.555283,88.349962,metro_park_street,Park Street,Metro,22.55516,88.35012,21.22048982368155,unverified,candidate
+cWsupPxXx,City Centre,Bus,22.587628,88.409074,metro_city_centre,City Centre,Metro,22.5871,88.40789,134.99216020133312,unverified,candidate
+cfeAvZOkU,City Centre,Bus,22.587814,88.40899,metro_city_centre,City Centre,Metro,22.5871,88.40789,138.04695032271147,unverified,candidate
+cYtaLSrny,Patipukur,Bus,22.608245,88.395104,rail_patipukur,Patipukur,Suburban Train,22.60655,88.39525,189.07032346569264,unverified,candidate
+cPnPgABKg,Tikiapara,Bus,22.598165,88.322582,rail_tikiapara,Tikiapara,Suburban Train,22.59858,88.32403,155.64604706029937,unverified,candidate
+czovgRzwi,Kamarkundu,Bus,22.822435,88.205281,rail_kamarkundu_2,Kamarkundu,Suburban Train,22.82168,88.20473,101.17829213483057,unverified,candidate
+cZXKfKRiA,Rabindra Sadan,Bus,22.54157,88.346692,metro_rabindra_sadan,Rabindra Sadan,Metro,22.54149,88.34735,68.15948061370626,unverified,candidate
+ckQWJEXWT,Titagarh,Bus,22.740719,88.372634,rail_titagarh,Titagarh,Suburban Train,22.74113,88.37458,204.7300329375328,unverified,candidate
+cRBAaTDfj,VIP Bazar,Bus,22.525568,88.395076,metro_vip_bazar,VIP Bazar,Metro,22.52468,88.39623,154.26955099170704,unverified,candidate
+clKjCiVHP,Majerhat,Bus,22.518847,88.323888,metro_majerhat,Majerhat,Metro,22.51915,88.32366,41.03197159569178,unverified,candidate
+clKjCiVHP,Majerhat,Bus,22.518847,88.323888,rail_majerhat,Majerhat,Suburban Train,22.51905,88.32213,181.98120432740734,unverified,candidate
+cHQLdPmph,Mourigram,Bus,22.580034,88.254176,rail_mourigram,Mourigram,Suburban Train,22.58027,88.25603,192.152549774934,unverified,candidate
+cjrrgyOCs,Mourigram,Bus,22.579764,88.254331,rail_mourigram,Mourigram,Suburban Train,22.58027,88.25603,183.2878808596954,unverified,candidate
+cHUEQifmC,Park Street,Bus,22.555101,88.350168,metro_park_street,Park Street,Metro,22.55516,88.35012,8.205867589149129,unverified,candidate
+clEJDrXUD,Princep Ghat,Bus,22.555502,88.331789,rail_princep_ghat,Princep Ghat,Suburban Train,22.55659,88.33141,127.08611191511723,unverified,candidate
+cyUeDXGtB,Karunamoyee,Bus,22.58602,88.42158,metro_karunamoyee,Karunamoyee,Metro,22.58638,88.42153,40.35797152015806,unverified,candidate
+cHvsEliUY,Pantihal,Bus,22.65934,88.112158,rail_pantihal,Pantihal,Suburban Train,22.6589,88.11346,142.2777619530229,unverified,candidate
+cJDnkXARA,Bally Ghat,Bus,22.654143,88.347577,rail_bally_ghat,Bally Ghat,Suburban Train,22.65243,88.34791,193.51777827110203,unverified,candidate
+crmPXmSuk,Kamarkundu,Bus,22.822375,88.205367,rail_kamarkundu_2,Kamarkundu,Suburban Train,22.82168,88.20473,101.16592695671117,unverified,candidate
+cFdnjEJUQ,Shyamnagar,Bus,22.828888,88.380139,rail_shyamnagar,Shyamnagar,Suburban Train,22.82852,88.38019,41.252190943249005,unverified,candidate
+cEoEZKMtk,Shyamnagar,Bus,22.828779,88.380038,rail_shyamnagar,Shyamnagar,Suburban Train,22.82852,88.38019,32.74256406399162,unverified,candidate
+chqNpPhnf,Mahanayak Uttam Kumar,Bus,22.494971,88.345526,metro_mahanayak_uttam_kumar,Mahanayak Uttam Kumar,Metro,22.49477,88.34509,50.05873067669779,unverified,candidate
+cEXOWtlBQ,Pantihal,Bus,22.659265,88.112085,rail_pantihal,Pantihal,Suburban Train,22.6589,88.11346,146.81319470786096,unverified,candidate
+cuafJihTK,Birati,Bus,22.663569,88.428535,rail_birati,Birati,Suburban Train,22.66432,88.4275,135.09955414680155,unverified,candidate
+cksDTiJhm,Dignagar,Bus,23.319391,88.454075,rail_dignagar,Dignagar,Suburban Train,23.31888,88.45591,195.80114028608818,unverified,candidate
+cFtKXYkCX,Santragachi,Bus,22.585159,88.283772,rail_santragachi,Santragachi,Suburban Train,22.5847,88.28307,88.31413222685742,unverified,candidate
+cRdqlLWkw,Mahanayak Uttam Kumar,Bus,22.495024,88.345683,metro_mahanayak_uttam_kumar,Mahanayak Uttam Kumar,Metro,22.49477,88.34509,67.15007581664786,unverified,candidate
+csdCaAOAh,Esplanade,Bus,22.562722,88.35107,metro_esplanade,Esplanade,Metro,22.56361,88.35121,99.78208883543357,unverified,candidate
+cMWjYglVC,VIP Bazar,Bus,22.525315,88.395436,metro_vip_bazar,VIP Bazar,Metro,22.52468,88.39623,107.87290334679523,unverified,candidate
+cXLgkuuys,Bally Ghat,Bus,22.653658,88.347774,rail_bally_ghat,Bally Ghat,Suburban Train,22.65243,88.34791,137.2586992735964,unverified,candidate
+cpoSTsZZX,Rabindra Sadan,Bus,22.541768,88.346568,metro_rabindra_sadan,Rabindra Sadan,Metro,22.54149,88.34735,86.05495851098046,unverified,candidate
+cSPKSAknP,Jessore Road,Bus,22.640529,88.429729,metro_jessore_road,Jessore Road,Metro,22.63926,88.42977,141.1690830264994,unverified,candidate
+cetkIzCEI,Bally Ghat,Bus,22.651948,88.348387,rail_bally_ghat,Bally Ghat,Suburban Train,22.65243,88.34791,72.58428595444454,unverified,candidate
+cmzvrgHMF,Birati,Bus,22.663523,88.428684,rail_birati,Birati,Suburban Train,22.66432,88.4275,150.37747459997283,unverified,candidate
+cHRQNdUPG,Majerhat,Bus,22.519179,88.323883,metro_majerhat,Majerhat,Metro,22.51915,88.32366,23.131642740172165,unverified,candidate
+cHRQNdUPG,Majerhat,Bus,22.519179,88.323883,rail_majerhat,Majerhat,Suburban Train,22.51905,88.32213,180.63249084975934,unverified,candidate
+ceIMMAhsB,Bally Ghat,Bus,22.654121,88.347555,rail_bally_ghat,Bally Ghat,Suburban Train,22.65243,88.34791,191.5269601259592,unverified,candidate
+s705f7f8797,Esplanade,Bus,22.563015,88.349971,metro_esplanade,Esplanade,Metro,22.56361,88.35121,143.39972646865982,unverified,candidate
+s5fbfc8d4de,Taratala,Bus,22.507695,88.320353,metro_taratala,Taratala,Metro,22.50769,88.32038,2.8287499894639048,unverified,candidate
+s29b4cef528,Esplanade,Bus,22.563614,88.35121,metro_esplanade,Esplanade,Metro,22.56361,88.35121,0.4447797065685877,unverified,candidate
+s461dfe1162,Sealdah,Bus,22.565472,88.37128,metro_sealdah,Sealdah,Metro,22.56661,88.36978,199.33697092017482,unverified,candidate
+sc8e82aa19f,Brace Bridge,Bus,22.517921,88.301137,rail_brace_bridge,Brace Bridge,Suburban Train,22.51792,88.30114,0.32760051233668436,unverified,candidate
+s872b5fb1e9,Taldi,Bus,22.342795,88.611156,rail_taldi,Taldi,Suburban Train,22.34279,88.61116,0.6916271819668911,unverified,candidate
+s6bd7f19f6f,Canning,Bus,22.313617,88.668694,rail_canning,Canning,Suburban Train,22.31362,88.66869,0.5297074389459145,unverified,candidate
+saf48e2adbc,Madhyamgram,Bus,22.694784,88.453018,rail_madhyamgram,Madhyamgram,Suburban Train,22.69478,88.45302,0.48982047271119544,unverified,candidate
+s2aa921015d,Karunamoyee,Bus,22.58638,88.421531,metro_karunamoyee,Karunamoyee,Metro,22.58638,88.42153,0.10266644778913493,unverified,candidate
+s9f7edefd82,Malatipur,Bus,22.651678,88.762602,rail_malatipur,Malatipur,Suburban Train,22.65168,88.7626,0.30261992991561965,unverified,candidate
+s33938de99a,Shyambazar,Bus,22.601491,88.372612,metro_shyambazar,Shyambazar,Metro,22.60133,88.3725,21.27640077460033,unverified,candidate
+s9f302ccc02,Belgachia,Bus,22.605928,88.386159,metro_belgachia,Belgachia,Metro,22.60592,88.38639,23.729262517124315,unverified,candidate
+sfbe51f38f2,Patipukur,Bus,22.606551,88.395245,rail_patipukur,Patipukur,Suburban Train,22.60655,88.39525,0.5251638722798858,unverified,candidate
+s515faf0c04,Duttapukur,Bus,22.768501,88.539618,rail_duttapukur,Duttapukur,Suburban Train,22.7685,88.5397,8.408210001616666,unverified,candidate
+sb4f70bef91,Durganagar,Bus,22.650497,88.419215,rail_durganagar,Durganagar,Suburban Train,22.6505,88.41922,0.6119993324094636,unverified,candidate
+s1eaf12977a,Dakshineswar,Bus,22.652699,88.363164,metro_dakshineswar,Dakshineswar,Metro,22.65403,88.36375,159.7502388274081,unverified,candidate
+s4dff190531,Sealdah,Bus,22.566415,88.370024,metro_sealdah,Sealdah,Metro,22.56661,88.36978,33.13407829455335,unverified,candidate
+s4dff190531,Sealdah,Bus,22.566415,88.370024,rail_sealdah,Sealdah,Suburban Train,22.56797,88.3711,205.19267819422606,unverified,candidate
+s8ec8756e4f,Rabindra Sadan,Bus,22.54149,88.347349,metro_rabindra_sadan,Rabindra Sadan,Metro,22.54149,88.34735,0.10269987650757859,unverified,candidate
+s0805c5bbc1,Maidan,Bus,22.549375,88.348725,metro_maidan,Maidan,Metro,22.54947,88.34879,12.495798642548975,unverified,candidate
+sf537f2e946,Girish Park,Bus,22.587,88.362,metro_girish_park,Girish Park,Metro,22.58714,88.36294,97.75348649191385,unverified,candidate
+s4d426b1c6c,Chandni Chowk,Bus,22.567,88.352,metro_chandni_chowk,Chandni Chowk,Metro,22.56701,88.35416,221.7934952987574,unverified,candidate
+sb37b487d5b,Girish Park,Bus,22.58677,88.362875,metro_girish_park,Girish Park,Metro,22.58714,88.36294,41.679816326452375,unverified,candidate
+s01906cd753,Bengal Chemical,Bus,22.57998,88.401385,metro_bengal_chemical,Bengal Chemical,Metro,22.58007,88.4013,13.278265595186353,unverified,candidate
+sa5b01b9d46,VIP Bazar,Bus,22.524685,88.396233,metro_vip_bazar,VIP Bazar,Metro,22.52468,88.39623,0.635654216578856,unverified,candidate
+sd8091292ac,Birati,Bus,22.663569,88.428535,rail_birati,Birati,Suburban Train,22.66432,88.4275,135.09955414680155,unverified,candidate
+s5662d1a6e0,Esplanade,Bus,22.565392,88.350601,metro_esplanade,Esplanade,Metro,22.56361,88.35121,207.782684374686,unverified,candidate
+sad9f604de3,Thakurpukur,Bus,22.464408,88.307532,metro_thakurpukur,Thakurpukur,Metro,22.46437,88.30753,4.230402136318535,unverified,candidate
+sdd5a4501fd,Diamond Harbour,Bus,22.19258,88.191112,rail_diamond_harbour,Diamond Harbour,Suburban Train,22.19258,88.19111,0.2059151045168469,unverified,candidate
+s3225c4008c,Kulpi,Bus,22.076521,88.25576,rail_kulpi,Kulpi,Suburban Train,22.07652,88.25576,0.1111949267305623,unverified,candidate
+se97161550d,Karanjali,Bus,22.034817,88.245697,rail_karanjali,Karanjali,Suburban Train,22.03482,88.2457,0.4548569443189776,unverified,candidate
+s49e6c82dcf,Santragachi,Bus,22.585159,88.283772,rail_santragachi,Santragachi,Suburban Train,22.5847,88.28307,88.31413222685742,unverified,candidate
+sccac8351d8,Uluberia,Bus,22.472223,88.093845,rail_uluberia,Uluberia,Suburban Train,22.47222,88.09384,0.6125558985419551,unverified,candidate
+s366fa5dd01,Bagnan,Bus,22.462563,87.970121,rail_bagnan,Bagnan,Suburban Train,22.46256,87.97012,0.34905316925040664,unverified,candidate
+s0adeeb0f07,Mecheda,Bus,22.413996,87.857792,rail_mecheda,Mecheda,Suburban Train,22.4138,87.8586,85.8697721835343,unverified,candidate
+s7ecde94340,Nachinda,Bus,21.873804,87.752164,rail_nachinda,Nachinda,Suburban Train,21.8738,87.75216,0.6067937097053148,unverified,candidate
+s2a5cf6fb6c,Baharu,Bus,22.204738,88.444184,rail_baharu,Baharu,Suburban Train,22.20474,88.44418,0.46800854149943716,unverified,candidate
+scf23104609,Princep Ghat,Bus,22.55502,88.33207,rail_princep_ghat,Princep Ghat,Suburban Train,22.55659,88.33141,187.27046551833172,unverified,candidate
+s61605f9f17,Basirhat,Bus,22.650185,88.869347,rail_basirhat,Basirhat,Suburban Train,22.65019,88.86935,0.6355182110729839,unverified,candidate
+s6be7ffbaa9,Hasnabad,Bus,22.571082,88.913531,rail_hasnabad,Hasnabad,Suburban Train,22.57108,88.91353,0.24494894930272781,unverified,candidate
+scd96c7f2b1,Esplanade,Bus,22.564133,88.350224,metro_esplanade,Esplanade,Metro,22.56361,88.35121,116.75906748954134,unverified,candidate
+s77bc03a4a5,Amta,Bus,22.574403,88.018885,rail_amta,Amta,Suburban Train,22.57487,88.0189,51.95086496899352,unverified,candidate
+s369bb82744,Park Circus,Bus,22.54078,88.373881,rail_park_circus,Park Circus,Suburban Train,22.54078,88.37388,0.10270040472453026,unverified,candidate
+s6ef206beda,Karunamoyee,Bus,22.585995,88.420911,metro_karunamoyee,Karunamoyee,Metro,22.58638,88.42153,76.62493963207997,unverified,candidate
+s67b5f12bf5,Central,Bus,22.572289,88.358706,metro_central,Central,Metro,22.57249,88.35874,22.62117887901116,unverified,candidate
+s2b60b56355,Rishra,Bus,22.724706,88.343435,rail_rishra,Rishra,Suburban Train,22.72519,88.34336,54.365286437313365,unverified,candidate
+s17cb8edee5,Birati,Bus,22.66432,88.427496,rail_birati,Birati,Suburban Train,22.66432,88.4275,0.41043302813107985,unverified,candidate
+sab61d2f020,Phulia,Bus,23.229962,88.497402,rail_phulia,Phulia,Suburban Train,23.22996,88.4974,0.3020272739775081,unverified,candidate
+s8ae35a6e29,Palta,Bus,22.782629,88.370275,rail_palta,Palta,Suburban Train,22.78263,88.37027,0.524519626356333,unverified,candidate
+se98817703d,Namkhana,Bus,21.771765,88.238991,rail_namkhana,Namkhana,Suburban Train,21.77177,88.23899,0.5654830600448993,unverified,candidate
+s29661157ee,Kolaghat,Bus,22.435141,87.880907,rail_kolaghat,Kolaghat,Suburban Train,22.43514,87.88091,0.3277738346902902,unverified,candidate
+s2fea6828e4,Dankuni,Bus,22.677961,88.290763,rail_dankuni,Dankuni,Suburban Train,22.67796,88.29076,0.3272637428070757,unverified,candidate
+s6be9a6708d,Kona,Bus,22.618466,88.296875,rail_kona,Kona,Suburban Train,22.61847,88.29688,0.679128947215122,unverified,candidate
+s86a8b96309,Ukilerhat,Bus,21.824735,88.2302,rail_ukilerhat,Ukilerhat,Suburban Train,21.82473,88.2302,0.5559746336528115,unverified,candidate
+sf70e3242d0,Dhubulia,Bus,23.485947,88.440349,rail_dhubulia,Dhubulia,Suburban Train,23.48595,88.44035,0.3488257420743507,unverified,candidate
+s55f33a9bd9,Howrah Maidan,Bus,22.583859,88.333998,metro_howrah_maidan,Howrah Maidan,Metro,22.58386,88.334,0.23351114049641258,unverified,candidate
+s38fdc3bc11,Eden Gardens,Bus,22.563915,88.338321,rail_eden_gardens,Eden Gardens,Suburban Train,22.56392,88.33832,0.5653774211035861,unverified,candidate
+s45d102483c,Behala Chowrasta,Bus,22.487405,88.313339,metro_behala_chowrasta,Behala Chowrasta,Metro,22.48735,88.31338,7.426027328730652,unverified,candidate
+s2ffb586b10,Kakdwip,Bus,21.881292,88.193995,rail_kakdwip,Kakdwip,Suburban Train,21.88129,88.194,0.5618112095014898,unverified,candidate
+s0ef5523120,Henria,Bus,21.971826,87.794424,rail_henria,Henria,Suburban Train,21.97183,87.79442,0.6066004858392592,unverified,candidate
+se0cd8ef355,Kolaghat,Bus,22.433776,87.881805,rail_kolaghat,Kolaghat,Suburban Train,22.43514,87.88091,177.38503912830254,unverified,candidate
+s440d08ee5a,Gurap,Bus,23.025068,88.112199,rail_gurap,Gurap,Suburban Train,23.02507,88.1122,0.244806036677632,unverified,candidate
+sed6167fe8e,Masagram,Bus,23.135084,88.042668,rail_masagram,Masagram,Suburban Train,23.13508,88.04267,0.48954212175248923,unverified,candidate
+s779c4ca6e2,Memari,Bus,23.172683,88.09598,rail_memari,Memari,Suburban Train,23.17268,88.09598,0.3335847801916869,unverified,candidate
+s38de956016,Nandakumar,Bus,22.190659,87.927636,rail_nandakumar,Nandakumar,Suburban Train,22.19066,87.92764,0.4265830150798945,unverified,candidate
+s2a14ea0cd1,Haldia,Bus,22.044614,88.065459,rail_haldia,Haldia,Suburban Train,22.04461,88.06546,0.4565649144257766,unverified,candidate
+s8fbf5668b2,Jadavpur,Bus,22.495052,88.374971,rail_jadavpur,Jadavpur,Suburban Train,22.49508,88.37501,5.074129610971822,unverified,candidate
+sfd78ec262c,Kanthi,Bus,21.788462,87.733908,rail_kanthi,Kanthi,Suburban Train,21.78846,87.73391,0.30348065943469305,unverified,candidate
+se384485664,Joka,Bus,22.452347,88.301824,metro_joka,Joka,Metro,22.45235,88.30182,0.529388940765461,unverified,candidate
+s32f23aa836,Bally,Bus,22.656987,88.339179,rail_bally,Bally,Suburban Train,22.65506,88.3403,243.19713102484636,unverified,candidate
+sc2a5568719,Habra,Bus,22.840869,88.657583,rail_habra,Habra,Suburban Train,22.84087,88.65758,0.3269186655560528,unverified,candidate
+sd48c7bd67f,Guma,Bus,22.808582,88.600893,rail_guma,Guma,Suburban Train,22.80858,88.60089,0.37949122635534116,unverified,candidate
+s45e9e12682,Bira,Bus,22.789751,88.572234,rail_bira,Bira,Suburban Train,22.7896,88.5716,67.1278236995826,unverified,candidate
+s8f0d0f5479,Duttapukur,Bus,22.769006,88.5407,rail_duttapukur,Duttapukur,Suburban Train,22.7685,88.5397,116.95344257301403,unverified,candidate
+sd2a3aeacbe,Balgona,Bus,23.458066,87.950407,rail_balgona,Balgona,Suburban Train,23.45807,87.95041,0.5398832205877516,unverified,candidate
+s40d508237d,Shrikhanda,Bus,23.595681,88.061684,rail_shrikhanda,Shrikhanda,Suburban Train,23.59568,88.06168,0.42248827256583116,unverified,candidate
+s4ac1b72d0b,Mayapur,Bus,22.869022,87.867193,rail_mayapur,Mayapur,Suburban Train,22.86897,87.86737,19.033957013287843,unverified,candidate
+se768d05a78,Belgharia,Bus,22.661361,88.389214,rail_belgharia,Belgharia,Suburban Train,22.66136,88.38921,0.4252374028838841,unverified,candidate
+sb701d38456,Aranghata,Bus,23.242173,88.613518,rail_aranghata,Aranghata,Suburban Train,23.24217,88.61352,0.39119610294686075,unverified,candidate
+se2ef68f024,Goghat,Bus,22.898722,87.70795,rail_goghat,Goghat,Suburban Train,22.89872,87.70795,0.22238985310746306,unverified,candidate
+s9750a012fd,Bhatar,Bus,23.406792,87.925068,rail_bhatar,Bhatar,Suburban Train,23.40679,87.92507,0.3018435099065075,unverified,candidate
+sdbe063ad76,Barrackpore,Bus,22.760336,88.371099,rail_barrackpore,Barrackpore,Suburban Train,22.76034,88.3711,0.4564457052848952,unverified,candidate
+sba0dbf21c5,Makardaha,Bus,22.628688,88.236682,rail_makardaha,Makardaha,Suburban Train,22.62869,88.23668,0.3026432278981989,unverified,candidate
+metro_dum_dum,Dum Dum,Metro,22.62111,88.3929,rail_dum_dum,Dum Dum,Suburban Train,22.6216,88.3927,58.22433313970822,unverified,candidate
+metro_baranagar,Baranagar,Metro,22.65308,88.3806,rail_baranagar,Baranagar,Suburban Train,22.65349,88.37886,184.28107810444897,unverified,candidate
+metro_sealdah,Sealdah,Metro,22.56661,88.36978,rail_sealdah,Sealdah,Suburban Train,22.56797,88.3711,203.0756313934992,unverified,candidate
+metro_majerhat,Majerhat,Metro,22.51915,88.32366,rail_majerhat,Majerhat,Suburban Train,22.51905,88.32213,157.54916989533174,unverified,candidate
+metro_dum_dum_cantonment,Dum Dum Cantonment,Metro,22.63759,88.41216,rail_dum_dum_cantonment,Dum Dum Cantonment,Suburban Train,22.63649,88.41202,123.15541764626836,unverified,candidate
+s5c39a5d729,Park Street,Bus,22.554892,88.350218,metro_park_street,Park Street,Metro,22.55516,88.35012,31.453622729234365,unverified,candidate
+s49b4f8d8b7,Shyambazar,Bus,22.601335,88.372497,metro_shyambazar,Shyambazar,Metro,22.60133,88.3725,0.6355712275668578,unverified,candidate
+s74762a1d2e,Karunamoyee,Bus,22.584979,88.422297,metro_karunamoyee,Karunamoyee,Metro,22.58638,88.42153,174.55528492664115,unverified,candidate
+sc1ad0ef2c5,Sealdah,Bus,22.566606,88.369782,metro_sealdah,Sealdah,Metro,22.56661,88.36978,0.48990068915780155,unverified,candidate
+sc1ad0ef2c5,Sealdah,Bus,22.566606,88.369782,rail_sealdah,Sealdah,Suburban Train,22.56797,88.3711,203.27028208862134,unverified,candidate
+sae653a0ecc,Sealdah,Bus,22.568471,88.371109,metro_sealdah,Sealdah,Metro,22.56661,88.36978,247.8781094595451,unverified,candidate
+sae653a0ecc,Sealdah,Bus,22.568471,88.371109,rail_sealdah,Sealdah,Suburban Train,22.56797,88.3711,55.716322575159936,unverified,candidate
+s48be24eba1,Sakher Bazar,Bus,22.474894,88.309938,metro_sakher_bazar,Sakher Bazar,Metro,22.47485,88.30996,5.389536619325632,unverified,candidate
+sfb9bbb1bd5,Dasnagar,Bus,22.597997,88.308404,rail_dasnagar,Dasnagar,Suburban Train,22.598,88.3084,0.5290526796135276,unverified,candidate
+s3b8d7d7fcf,Mourigram,Bus,22.580034,88.254176,rail_mourigram,Mourigram,Suburban Train,22.58027,88.25603,192.152549774934,unverified,candidate
+s563b762434,Domjur,Bus,22.643163,88.209549,rail_domjur,Domjur,Suburban Train,22.64316,88.20955,0.3490136183399384,unverified,candidate
+sa66faf47a8,Kalighat,Bus,22.516875,88.345845,metro_kalighat,Kalighat,Metro,22.51688,88.34584,0.7568906086981083,unverified,candidate
+sfb8e814e5c,Magra,Bus,22.983868,88.368337,rail_magra,Magra,Suburban Train,22.98387,88.36834,0.3791695617171616,unverified,candidate
+s6d7b4afcb7,Bainchi,Bus,23.119663,88.196758,rail_bainchi,Bainchi,Suburban Train,23.11966,88.19676,0.3912939086847874,unverified,candidate
+s584fcb214c,Rasulpur,Bus,23.187442,88.040853,rail_rasulpur,Rasulpur,Suburban Train,23.18744,88.04085,0.3787932529588399,unverified,candidate
+saca8b62f2b,Dhatrigram,Bus,23.277971,88.311922,rail_dhatrigram,Dhatrigram,Suburban Train,23.27797,88.31192,0.23258863806138513,unverified,candidate
+s63e6d1f655,Hooghly,Bus,22.905211,88.376064,rail_hooghly,Hooghly,Suburban Train,22.90521,88.37606,0.42452990475002644,unverified,candidate
+s343d7ea244,Rajchandrapur,Bus,22.654657,88.322815,rail_rajchandrapur,Rajchandrapur,Suburban Train,22.65291,88.32131,248.16701035476567,unverified,candidate
+s1413e0a92e,Rajchandrapur,Bus,22.652914,88.321314,rail_rajchandrapur,Rajchandrapur,Suburban Train,22.65291,88.32131,0.6052373626594216,unverified,candidate
+s27ab68b64e,Titagarh,Bus,22.741352,88.372752,rail_titagarh,Titagarh,Suburban Train,22.74113,88.37458,189.08087976219,unverified,candidate
+s7931443282,Khardaha,Bus,22.72485,88.37771,rail_khardaha,Khardaha,Suburban Train,22.72485,88.37771,0.0,unverified,candidate
+s0e8cff4dff,Titagarh,Bus,22.741126,88.374584,rail_titagarh,Titagarh,Suburban Train,22.74113,88.37458,0.6050581889126744,unverified,candidate
+s0bdf9b1932,New Alipore,Bus,22.510533,88.335426,rail_new_alipore,New Alipore,Suburban Train,22.51053,88.33543,0.5292548464523329,unverified,candidate
+sbc6fb966f0,Patipukur,Bus,22.608229,88.395649,rail_patipukur,Patipukur,Suburban Train,22.60655,88.39525,191.13616004246424,unverified,candidate
+sbff7ccfd19,Noapara,Bus,22.639966,88.394115,metro_noapara,Noapara,Metro,22.63984,88.39413,14.094877003673677,unverified,candidate
+s40a4929977,Kankinara,Bus,22.866753,88.405593,rail_kankinara,Kankinara,Suburban Train,22.86675,88.40559,0.4536015057203697,unverified,candidate
+s40551fd096,Purbasthali,Bus,23.452598,88.324863,rail_purbasthali,Purbasthali,Suburban Train,23.4526,88.32486,0.3782987017747086,unverified,candidate
+s6f764d6a2f,Nigan,Bus,23.505156,87.992506,rail_nigan,Nigan,Suburban Train,23.50516,87.99251,0.6034815462847363,unverified,candidate
+saada2b257b,Kaichar,Bus,23.536817,88.011558,rail_kaichar,Kaichar,Suburban Train,23.53682,88.01156,0.3909591440624113,unverified,candidate
+sc96bb207c4,Bagula,Bus,23.33497,88.645799,rail_bagula,Bagula,Suburban Train,23.33497,88.6458,0.1020997136402761,unverified,candidate
+sc475988aea,Chakdaha,Bus,23.078719,88.5298,rail_chakdaha,Chakdaha,Suburban Train,23.07872,88.5298,0.1111949267305623,unverified,candidate
+s1940e12507,dhakuria,Bus,22.509107,88.371131,rail_dhakuria,Dhakuria,Suburban Train,22.50911,88.37113,0.34904299988439286,unverified,candidate
+s46dfbdeb37,Howrah,Bus,22.583365,88.340345,metro_howrah,Howrah,Metro,22.58336,88.34035,0.7567227519706232,unverified,candidate
+sc5c79433b6,Hridaypur,Bus,22.710997,88.469999,rail_hridaypur,Hridaypur,Suburban Train,22.711,88.47,0.34899869747885354,unverified,candidate
+s40e520071b,Champahati,Bus,22.401883,88.493643,rail_champahati,Champahati,Suburban Train,22.40188,88.49364,0.4543079638474049,unverified,candidate
+s8881a0f268,Dakshinbari,Bus,22.65607,88.1825,rail_dakshinbari,Dakshinbari,Suburban Train,22.65607,88.1825,0.0,unverified,candidate
+sabba27e65f,Belgachia,Bus,22.60567,88.384708,metro_belgachia,Belgachia,Metro,22.60592,88.38639,174.88412415645664,unverified,candidate

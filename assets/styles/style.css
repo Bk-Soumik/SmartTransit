@@ -1,0 +1,241 @@
+
+/* =========================================
+   SMARTTRANSIT HOMEPAGE
+========================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    background: var(--lime);
+    color: var(--black);
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.brand-name {
+    color: var(--white);
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.brand-name span {
+    color: var(--lime);
+}
+
+.brand-tagline {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+.live-status {
+    background: var(--navy-card);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 11px;
+    color: var(--white);
+    letter-spacing: 1px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: var(--lime);
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101B32, #080A0F);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 55px 45px;
+    margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+.hero-tag, .section-label {
+    color: var(--lime);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 3.8rem !important;
+    line-height: 1.12;
+    margin-top: 20px;
+}
+
+.hero h1 span {
+    color: var(--lime);
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+.section-heading {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--white);
+    margin: 10px 0 20px;
+}
+
+.journey-heading {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--white);
+    margin-top: 10px;
+}
+
+.journey-heading span {
+    color: var(--lime);
+}
+
+.transport-card {
+    background: linear-gradient(145deg, #17233A, #151A23);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px 20px;
+    min-height: 290px;
+    transition: 0.25s ease;
+}
+
+.transport-card:hover {
+    border-color: var(--lime);
+    transform: translateY(-4px);
+}
+
+.transport-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.transport-name {
+    color: var(--white);
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.transport-description {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.transport-time {
+    color: var(--lime);
+    font-size: 35px;
+    font-weight: 900;
+    margin-top: 25px;
+}
+
+.transport-caption {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.crowd-label {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-top: 22px;
+}
+
+.crowd-value {
+    font-size: 17px;
+    font-weight: 800;
+    margin-top: 6px;
+}
+
+.low {
+    color: var(--lime);
+}
+
+.moderate {
+    color: #FFC857;
+}
+
+.high {
+    color: #FF7777;
+}
+
+.time-card {
+    background: var(--navy-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 17px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.time-slot {
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.feature-card {
+    background: var(--dark-grey);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+    min-height: 190px;
+}
+
+.feature-card:hover {
+    border-color: var(--lime);
+}
+
+.feature-card h3 {
+    color: var(--lime) !important;
+    margin-top: 15px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.feature-icon {
+    color: var(--lime);
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-brand {
+    color: var(--lime);
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.footer p {
+    font-size: 12px;
+    color: var(--muted);
+}

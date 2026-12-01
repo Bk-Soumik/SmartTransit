@@ -1,0 +1,8 @@
+bus route => route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
+metro route =>route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
+train route => route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
+
+smarttransit_cleaned_2025 => datetime,date,hour,day_of_week,is_weekend,transport_mode,entity_type,entity_name,entity_id,passenger_count,assumed_hourly_capacity,occupancy_percentage,crowd_level,data_source
+
+hour,day,month,day_of_week,is_weekend,transport_mode_Bus,transport_mode_Metro,transport_mode_Suburban Train,entity_type_Route,entity_type_Station,entity_name_AC-1,entity_name_AC-37B,entity_name_Ballygunge,entity_name_Dum Dum,entity_name_Dum Dum Junction,entity_name_Esplanade,entity_name_Howrah,entity_name_Park Street,entity_name_S-5,entity_name_Sealdah,entity_name_Sealdah Metro,entity_id_AC-1,entity_id_AC-37B,entity_id_BALLYGUNGE,entity_id_DUMDUM_JN,entity_id_HOWRAH,entity_id_KDMI,entity_id_KESP,entity_id_KPSK,entity_id_S-5,entity_id_SDHM,entity_id_SEALDAH
+
